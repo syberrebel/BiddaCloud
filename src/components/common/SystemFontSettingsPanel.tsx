@@ -24,7 +24,7 @@ export const APPROVED_BENGALI_FONTS: FontOption<BengaliFontFamily>[] = [
     nameBn: 'কালপুরুষ',
     category: 'অফিসিয়াল আদর্শ (Official Standard)',
     descriptionBn: 'সরকারি সার্কুলার, প্রাতিষ্ঠানিক সনদ, টেস্টমোনিয়াল ও অফিশিয়াল নথিপত্রের জন্য সর্বাধিক নির্ভরযোগ্য আদর্শ বাংলা ফন্ট।',
-    sampleTextBn: 'বিদ্যালোক শিক্ষা ব্যবস্থাপনা — গণপ্রজাতন্ত্রী বাংলাদেশ সরকার অনুমোদিত বিদ্যালয়।',
+    sampleTextBn: 'বিদ্যা ক্লাউড শিক্ষা ব্যবস্থাপনা — গণপ্রজাতন্ত্রী বাংলাদেশ সরকার অনুমোদিত বিদ্যালয়।',
   },
   {
     id: 'SolaimanLipi',
@@ -83,7 +83,7 @@ export const APPROVED_ENGLISH_FONTS: FontOption<EnglishFontFamily>[] = [
     nameBn: 'ইন্টার (Inter)',
     category: 'আধুনিক UI (Clean UI Standard)',
     descriptionBn: 'ক্রিস্প, অত্যন্ত পরিচ্ছন্ন ও সব ধরণের রেজোলিউশনে সর্বোচ্চ পঠনযোগ্য আধুনিক ইংরেজি ফন্ট।',
-    sampleTextEn: `Bidyalok Education Management Software — Version ${APP_VERSION}`,
+    sampleTextEn: `BiddaCloud Education Management Software — Version ${APP_VERSION}`,
   },
   {
     id: 'Roboto',
@@ -236,7 +236,7 @@ export const SystemFontSettingsPanel: React.FC = () => {
               আমার সোনার বাংলা, আমি তোমায় ভালোবাসি। চিরদিন তোমার আকাশ, তোমার বাতাস, আমার প্রাণে বাজায় বাঁশি।
             </h3>
             <p className="text-sm text-slate-700 mt-1 leading-relaxed">
-              বিদ্যালোক (Bidyalok) শিক্ষা ব্যবস্থাপনা সফটওয়্যার — ডিজিটাল ফলোআপ ও হোম ভিজিট রেজিষ্টার। 
+              বিদ্যা ক্লাউড (BiddaCloud) শিক্ষা ব্যবস্থাপনা সফটওয়্যার — ডিজিটাল ফলোআপ ও হোম ভিজিট রেজিষ্টার। 
               রোল নম্বর: ১২৩৪৫৬৭৮৯০ • শিক্ষাবর্ষ: ২০২৬ খ্রিঃ।
             </p>
           </div>

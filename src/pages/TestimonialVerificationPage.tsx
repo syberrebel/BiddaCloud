@@ -135,7 +135,7 @@ export const TestimonialVerificationPage: React.FC = () => {
             </div>
             <div>
               <h1 className="font-bold text-slate-900 text-base sm:text-lg leading-tight">
-                {institution?.nameBn || institution?.name || 'বিদ্যালোক ডিজিটাল সনদ যাচাই'}
+                {institution?.nameBn || institution?.name || 'বিদ্যা ক্লাউড ডিজিটাল সনদ যাচাই'}
               </h1>
               <p className="text-xs text-slate-500 font-medium">
                 অফিসিয়াল প্রশংসাপত্র ও চারিত্রিক সনদ ভেরিফিকেশন পোর্টাল
@@ -354,7 +354,7 @@ export const TestimonialVerificationPage: React.FC = () => {
 
       {/* Footer */}
       <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500">
-        বিদ্যালোক (Bidyalok) এডুকেশন ম্যানেজমেন্ট সিস্টেম • ডিজিটাল নিরাপত্তা যাচাই ফ্রেমওয়ার্ক
+        বিদ্যা ক্লাউড (BiddaCloud) এডুকেশন ম্যানেজমেন্ট সিস্টেম • ডিজিটাল নিরাপত্তা যাচাই ফ্রেমওয়ার্ক
       </footer>
     </div>
   );

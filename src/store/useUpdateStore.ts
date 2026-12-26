@@ -98,7 +98,7 @@ export const useUpdateStore = create<UpdateStore>((set, get) => ({
       latestRelease: {
         version: manifest.version,
         releaseDate: manifest.releaseDate,
-        name: `বিদ্যালোক সংস্করণ v${manifest.version}`,
+        name: `বিদ্যা ক্লাউড সংস্করণ v${manifest.version}`,
         body: manifest.changelog.bn,
         downloadUrl: manifest.assets.installer.downloadUrl,
         assetName: manifest.assets.installer.fileName,

@@ -300,7 +300,7 @@ export const CommitteePrintSheet: React.FC<CommitteePrintSheetProps> = ({
 
         {/* Official Footer Note */}
         <div className="mt-10 pt-3 border-t border-slate-300 flex items-center justify-between text-[10px] text-slate-400">
-          <span>বিদ্যালোক এডুকেশন ম্যানেজমেন্ট সিস্টেম দ্বারা প্রস্তুতকৃত</span>
+          <span>বিদ্যা ক্লাউড এডুকেশন ম্যানেজমেন্ট সিস্টেম দ্বারা প্রস্তুতকৃত</span>
           <span>মুদ্রণের তারিখ: {new Date().toLocaleDateString('bn-BD')}</span>
         </div>
       </div>

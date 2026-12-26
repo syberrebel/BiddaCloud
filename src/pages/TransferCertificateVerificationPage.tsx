@@ -90,7 +90,7 @@ export const TransferCertificateVerificationPage: React.FC = () => {
             </div>
             <div>
               <h1 className="font-bold text-slate-900 text-base leading-tight">
-                {institution?.nameBn || institution?.name || 'বিদ্যালোক ডিজিটাল সনদ যাচাই'}
+                {institution?.nameBn || institution?.name || 'বিদ্যা ক্লাউড ডিজিটাল সনদ যাচাই'}
               </h1>
               <p className="text-xs text-slate-500">
                 বিদ্যালয় পরিত্যাগপত্র (Transfer Certificate) যাচাই পোর্টাল
@@ -227,7 +227,7 @@ export const TransferCertificateVerificationPage: React.FC = () => {
       </main>
 
       <footer className="py-4 text-center text-[11px] text-slate-500 border-t border-slate-200 bg-white">
-        Prepared by Biddalok – Education Management System
+        Prepared by BiddaCloud – Education Management System
       </footer>
     </div>
   );

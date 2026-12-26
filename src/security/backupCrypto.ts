@@ -231,7 +231,7 @@ export function inspectBackupEnvelope(fileContent: string): BackupEnvelopeInspec
       format: 'invalid',
       requiresPassword: false,
       isValidEnvelope: false,
-      error: 'ফাইলটি কোনো বৈধ বিদ্যালোক ব্যাকআপ আর্কাইভ নয়।',
+      error: 'ফাইলটি কোনো বৈধ বিদ্যা ক্লাউড ব্যাকআপ আর্কাইভ নয়।',
     };
   }
 

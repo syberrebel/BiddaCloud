@@ -177,7 +177,7 @@ export const SubModuleGrid: React.FC<SubModuleGridProps> = ({
                 <p>
                   {isBn 
                     ? `"${selectedModule.titleBn}" মডিউলটি বিদ্যালয় সফটওয়্যারের ভবিষ্যতের রোডম্যাপের অংশ। এটি এখনো সক্রিয় হয়নি এবং সততা নিশ্চিত রাখতে কোনো ডামি বা অনুমিত ডেটা দেখানো হবে না।`
-                    : `The "${selectedModule.titleEn}" module is part of the future Biddalok release roadmap (${selectedModule.releaseMilestone || 'Upcoming'}). Per architecture rules, no simulated dummy records are generated.`}
+                    : `The "${selectedModule.titleEn}" module is part of the future BiddaCloud release roadmap (${selectedModule.releaseMilestone || 'Upcoming'}). Per architecture rules, no simulated dummy records are generated.`}
                 </p>
               </div>
 

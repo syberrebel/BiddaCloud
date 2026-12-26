@@ -43,8 +43,8 @@ export default function Login() {
     whiteLabel?.enabled && whiteLabel.appName
       ? whiteLabel.appName
       : isBn
-      ? institution?.nameBn || institution?.name || 'বিদ্যালোক ইআরপি'
-      : institution?.name || institution?.nameBn || 'Biddalok ERP';
+      ? institution?.nameBn || institution?.name || 'বিদ্যা ক্লাউড'
+      : institution?.name || institution?.nameBn || 'BiddaCloud';
 
   const logo =
     whiteLabel?.enabled && whiteLabel.appIcon

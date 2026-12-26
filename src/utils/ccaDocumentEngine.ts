@@ -757,7 +757,7 @@ export function sanitizePdfFilename(rawName: string): string {
     .replace(/\s+/g, '_')
     .replace(/_+/g, '_')
     .replace(/^_|_$/g, '');
-  const base = cleaned || 'Biddalok_CCA_Document';
+  const base = cleaned || 'BiddaCloud_CCA_Document';
   return base.toLowerCase().endsWith('.pdf') ? base : `${base}.pdf`;
 }
 

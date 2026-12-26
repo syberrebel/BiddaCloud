@@ -25,7 +25,7 @@ export const StaffProfileModal: React.FC<StaffProfileModalProps> = ({
 
   if (!isOpen || !staff) return null;
 
-  const appName = whiteLabel?.enabled && whiteLabel.appName ? whiteLabel.appName : (institution?.name || 'Biddalok');
+  const appName = whiteLabel?.enabled && whiteLabel.appName ? whiteLabel.appName : (institution?.name || 'BiddaCloud');
   const completion = staff.profileCompletion || 0;
 
   const handlePrint = () => {

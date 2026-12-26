@@ -124,8 +124,8 @@ export const VersionUpgradeWelcomeModal: React.FC = () => {
 
           <h2 className="text-lg font-bold tracking-tight">
             {isBn
-              ? `বিদ্যালোক v${APP_VERSION}-এ স্বাগতম!`
-              : `Welcome to Biddalok v${APP_VERSION}!`}
+              ? `বিদ্যা ক্লাউড v${APP_VERSION}-এ স্বাগতম!`
+              : `Welcome to BiddaCloud v${APP_VERSION}!`}
           </h2>
           <p className="text-xs text-emerald-50/90 mt-1 leading-relaxed">
             {isBn

@@ -593,7 +593,7 @@ export const BiddalokSignInCard: React.FC<BiddalokSignInCardProps> = ({
             {!isWhiteLabel && (
               <div className="flex items-center justify-between text-[11px] text-slate-500 pt-1 px-1">
                 <span className="font-medium">
-                  {isBn ? `বিদ্যালোক সংস্করণ ${formattedVersion}` : `Biddalok v${formattedVersion}`}
+                  {isBn ? `বিদ্যা ক্লাউড সংস্করণ ${formattedVersion}` : `BiddaCloud v${formattedVersion}`}
                 </span>
                 <span className="text-slate-400">{developerBrand}</span>
               </div>

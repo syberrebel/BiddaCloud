@@ -809,7 +809,7 @@ const InstitutionSettings = () => {
                       placeholder="e.g. Aziara High School"
                     />
                     <p className="text-xs text-slate-500">
-                      {isBn ? BN_DICT['will_be_shown_as'] : EN_DICT['will_be_shown_as']} {wlData.appName ? `${wlData.appName.split(' ').map(w => w[0]).join('').toUpperCase()} ERP by SoftDows` : 'Biddalok by SoftDows'}
+                      {isBn ? BN_DICT['will_be_shown_as'] : EN_DICT['will_be_shown_as']} {wlData.appName ? `${wlData.appName.split(' ').map(w => w[0]).join('').toUpperCase()} ERP by S.M. ATIQUR RAHMAN` : 'BiddaCloud by S.M. ATIQUR RAHMAN'}
                     </p>
                   </div>
                   

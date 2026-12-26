@@ -231,7 +231,7 @@ export const DataProtectionPanel: React.FC = () => {
         timestamp: new Date().toISOString(),
         platform: 'web',
         institutionId: instId,
-        institutionName: institution?.name || 'Biddalok Institution',
+        institutionName: institution?.name || 'BiddaCloud Institution',
         eiin: institution?.eiin || '',
         totalRecords: 0,
         recordCounts: {},
@@ -615,8 +615,8 @@ export const DataProtectionPanel: React.FC = () => {
 
           <p className="text-[11px] text-slate-500">
             {isBn
-              ? `ন্যূনতম স্কোপ (${GOOGLE_DRIVE_MINIMAL_SCOPE}): শুধুমাত্র বিদ্যালোক-তৈরি এনক্রিপ্টেড ফাইল অ্যাক্সেস করে।`
-              : `Minimal scope (${GOOGLE_DRIVE_MINIMAL_SCOPE}): accesses only Biddalok-created encrypted files.`}
+              ? `ন্যূনতম স্কোপ (${GOOGLE_DRIVE_MINIMAL_SCOPE}): শুধুমাত্র বিদ্যা ক্লাউড-তৈরি এনক্রিপ্টেড ফাইল অ্যাক্সেস করে।`
+              : `Minimal scope (${GOOGLE_DRIVE_MINIMAL_SCOPE}): accesses only BiddaCloud-created encrypted files.`}
           </p>
 
           <div className="flex flex-wrap gap-2">

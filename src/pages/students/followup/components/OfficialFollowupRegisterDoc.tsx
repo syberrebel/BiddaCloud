@@ -275,7 +275,7 @@ export const OfficialFollowupRegisterDoc: React.FC<OfficialFollowupRegisterDocPr
               <div className="w-20 shrink-0 text-right text-[10px] text-black">
                 <div className="border border-black rounded px-1.5 py-1 text-center bg-white">
                   <span className="block font-bold text-black">অফিসিয়াল কপি</span>
-                  <span className="text-[9px] text-black font-semibold">বিদ্যালোক</span>
+                  <span className="text-[9px] text-black font-semibold">বিদ্যা ক্লাউড</span>
                 </div>
               </div>
             </div>
@@ -609,8 +609,8 @@ export const OfficialFollowupRegisterDoc: React.FC<OfficialFollowupRegisterDocPr
             <div className="flex items-center justify-between text-[9.5px] text-black border-t border-black pt-1 mt-1 font-medium">
               <span>
                 {isBn
-                  ? `নথি প্রস্তুতের তারিখ: ${displayDate} • Bidyalok Education Management`
-                  : `Generated Date: ${displayDate} • Bidyalok Education Management`}
+                  ? `নথি প্রস্তুতের তারিখ: ${displayDate} • BiddaCloud Education Management`
+                  : `Generated Date: ${displayDate} • BiddaCloud Education Management`}
               </span>
               <span className="font-bold text-black">
                 {isBn

@@ -72,8 +72,8 @@ export const InstitutionSetupGate: React.FC<InstitutionSetupGateProps> = ({
         </h3>
         <p className="text-xs text-slate-600 leading-relaxed">
           {isBn 
-            ? `${featureName ? featureName + ' তৈরি বা প্রিন্ট' : 'অফিশিয়াল ডকুমেন্ট ইস্যু'} করার পূর্বে প্রতিষ্ঠানের নাম, EIIN ও প্রধান শিক্ষকের তথ্য সংরক্ষণ করতে হবে। বিদ্যালোক কোনো ডামি বা অননুমোদিত ফলব্যাক ব্যবহার করে না।`
-            : `Before issuing official documents${featureName ? ' for ' + featureName : ''}, please configure official institution name, EIIN, and headmaster details. Biddalok never outputs hardcoded dummy fallbacks.`}
+            ? `${featureName ? featureName + ' তৈরি বা প্রিন্ট' : 'অফিশিয়াল ডকুমেন্ট ইস্যু'} করার পূর্বে প্রতিষ্ঠানের নাম, EIIN ও প্রধান শিক্ষকের তথ্য সংরক্ষণ করতে হবে। বিদ্যা ক্লাউড কোনো ডামি বা অননুমোদিত ফলব্যাক ব্যবহার করে না।`
+            : `Before issuing official documents${featureName ? ' for ' + featureName : ''}, please configure official institution name, EIIN, and headmaster details. BiddaCloud never outputs hardcoded dummy fallbacks.`}
         </p>
       </div>
 

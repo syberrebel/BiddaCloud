@@ -150,7 +150,7 @@ export function sanitizePdfFilename(rawName: string): string {
     .replace(/\s+/g, '_')
     .replace(/_+/g, '_')
     .replace(/^_|_$/g, '');
-  const base = cleaned || 'Biddalok_CCA_Document';
+  const base = cleaned || 'BiddaCloud_CCA_Document';
   return base.toLowerCase().endsWith('.pdf') ? base : `${base}.pdf`;
 }
 
@@ -449,7 +449,7 @@ function drawContinuationHeader(
 ): void {
   const pageWidth = doc.internal.pageSize.getWidth();
   const instName = shapeBengaliText(
-    institution?.nameBn || institution?.name || 'বিদ্যালোক এডুকেশন সফটওয়্যার'
+    institution?.nameBn || institution?.name || 'বিদ্যা ক্লাউড এডুকেশন সফটওয়্যার'
   );
 
   doc.setFont('NotoSerifBengali', 'bold');
@@ -2062,7 +2062,7 @@ export function generateCertificatesPdf(
   const itmTitle = item?.nameBn || 'সহ-পাঠক্রমিক কার্যক্রম';
 
   const instName = shapeBengaliText(
-    institution?.nameBn || institution?.name || 'বিদ্যালোক শিক্ষা প্রতিষ্ঠান'
+    institution?.nameBn || institution?.name || 'বিদ্যা ক্লাউড শিক্ষা প্রতিষ্ঠান'
   );
   const instAddress = shapeBengaliText(
     institution?.addressBn || institution?.address || ''

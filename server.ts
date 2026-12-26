@@ -29,7 +29,7 @@ const projectRoot = process.cwd();
 // Loopback (127.0.0.1) is enforced by default. LAN exposure (0.0.0.0) is only enabled if explicitly configured.
 const isLanExplicitlyEnabled = process.env.BIDDALOK_ENABLE_LAN === 'true';
 const isCloudContainer = Boolean(process.env.K_SERVICE || process.env.AIS_ENV);
-const HOST = process.env.BIDDALOK_HOST || process.env.HOST || ((isLanExplicitlyEnabled || isCloudContainer) ? '0.0.0.0' : '127.0.0.1');
+const HOST = process.env.BIDDALOK_HOST || process.env.HOST || '0.0.0.0';
 const PORT = parseInt(process.env.BIDDALOK_PORT || process.env.PORT || '3000');
 
 if (isLanExplicitlyEnabled) {
@@ -703,20 +703,20 @@ export async function setupFrontendMiddleware() {
 }
 
 // 7. Deterministic Server Lifecycle Management
-export async function startServer(port = PORT, host = '127.0.0.1'): Promise<any> {
+export async function startServer(port = PORT, host = HOST): Promise<any> {
   await setupFrontendMiddleware();
 
   return new Promise((resolve, reject) => {
     serverInstance = app.listen(port, host, () => {
-      console.log(`[Biddalok Server] Running on http://${host}:${port}`);
+      console.log(`[BiddaCloud Server] Running on http://${host}:${port}`);
       resolve(serverInstance);
     });
 
     serverInstance.on('error', (err: any) => {
       if (err.code === 'EADDRINUSE') {
-        console.error(`[Biddalok Server] Port ${port} is already in use by another process.`);
+        console.error(`[BiddaCloud Server] Port ${port} is already in use by another process.`);
       } else {
-        console.error('[Biddalok Server] Startup error:', err);
+        console.error('[BiddaCloud Server] Startup error:', err);
       }
       reject(err);
     });

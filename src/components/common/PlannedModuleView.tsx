@@ -129,8 +129,8 @@ export const PlannedModuleView: React.FC<PlannedModuleViewProps> = ({ module: pr
               </h4>
               <p>
                 {isBn 
-                  ? `বিদ্যালোক (Bidyalok) সিস্টেম কোনো অনুমিত ডামি ফর্ম বা বিভ্রান্তিকর ফাঁকা টেবিল রেন্ডার করে না। "${activeModule.titleBn}" মডিউলটি বর্তমানে সক্রিয় ইঞ্জিনিয়ারিং পাইপলাইনে আছে এবং পরিকল্পিত ${activeModule.releaseMilestone} সংস্করণে যুক্ত হবে।`
-                  : `Bidyalok adheres strictly to a no-placeholder policy. This module is under active engineering for release milestone ${activeModule.releaseMilestone}. It will become operational in a future verified update.`}
+                  ? `বিদ্যা ক্লাউড (BiddaCloud) সিস্টেম কোনো অনুমিত ডামি ফর্ম বা বিভ্রান্তিকর ফাঁকা টেবিল রেন্ডার করে না। "${activeModule.titleBn}" মডিউলটি বর্তমানে সক্রিয় ইঞ্জিনিয়ারিং পাইপলাইনে আছে এবং পরিকল্পিত ${activeModule.releaseMilestone} সংস্করণে যুক্ত হবে।`
+                  : `BiddaCloud adheres strictly to a no-placeholder policy. This module is under active engineering for release milestone ${activeModule.releaseMilestone}. It will become operational in a future verified update.`}
               </p>
             </div>
           </div>

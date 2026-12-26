@@ -10,14 +10,14 @@ import packageJson from '../package.json';
  * Follows Semantic Versioning (SemVer 2.0.0).
  */
 export const APP_VERSION = packageJson.version; // Canonical SemVer SSoT from package.json
-export const APP_CANONICAL_NAME = 'বিদ্যালোক';
-export const APP_CANONICAL_NAME_EN = 'Biddalok';
+export const APP_CANONICAL_NAME = 'বিদ্যা ক্লাউড';
+export const APP_CANONICAL_NAME_EN = 'BiddaCloud';
 export const APP_TECHNICAL_NAME = 'biddalok';
 export const APP_ID = 'com.softdows.biddalok';
-export const APP_AUTHOR = 'SoftDows (Developed by Ansar Ahammad)';
-export const APP_WEBSITE = 'https://softdows.com/biddalok';
-export const APP_CONTACT_PHONE = '01813011052';
-export const APP_CONTACT_EMAIL = 'ahammadansar75@gmail.com';
+export const APP_AUTHOR = 'S.M. ATIQUR RAHMAN';
+export const APP_WEBSITE = '';
+export const APP_CONTACT_PHONE = '';
+export const APP_CONTACT_EMAIL = 'atiqurbd123@gmail.com';
 
 /**
  * Canonical Schema Versioning for Migration & Compatibility Gates

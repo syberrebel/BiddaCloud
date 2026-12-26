@@ -694,7 +694,7 @@ export const RevenueScholarshipFormDocument: React.FC<RevenueScholarshipFormDocu
 
             {/* Single Page Footer */}
             <div className="pt-1 border-t border-slate-300 text-[8px] text-slate-600 flex items-center justify-between shrink-0 mt-1">
-              <span className="font-semibold text-slate-700">ব্যবস্থাপনায়: Biddalok by NiceTrix | Developed by SoftDows</span>
+              <span className="font-semibold text-slate-700">ব্যবস্থাপনায়: BiddaCloud | Developer: S.M. ATIQUR RAHMAN</span>
               <span className="font-bold text-slate-900 bg-slate-100 px-2.5 py-0.5 rounded-full border border-slate-300">
                 পাতা ১/১ (একক পৃষ্ঠা ফরম)
               </span>
@@ -1129,7 +1129,7 @@ export const RevenueScholarshipFormDocument: React.FC<RevenueScholarshipFormDocu
 
             {/* Page 1 Official Footer */}
             <div className="pt-1.5 border-t border-slate-300 text-[8.5px] text-slate-600 flex items-center justify-between shrink-0 mt-1.5">
-              <span className="font-semibold text-slate-700">ব্যবস্থাপনায়: Biddalok by NiceTrix | Developed by SoftDows</span>
+              <span className="font-semibold text-slate-700">ব্যবস্থাপনায়: BiddaCloud | Developer: S.M. ATIQUR RAHMAN</span>
               <span className="font-bold text-slate-900 bg-slate-100 px-3 py-0.5 rounded-full border border-slate-300">
                 পাতা ১/২ (চলমান... পরবর্তী পাতায় যাচাই ও প্রশাসনিক অনুমোদন)
               </span>
@@ -1377,7 +1377,7 @@ export const RevenueScholarshipFormDocument: React.FC<RevenueScholarshipFormDocu
 
             {/* Page 2 Official Footer */}
             <div className="pt-2 border-t border-slate-300 text-[9.5px] text-slate-600 flex items-center justify-between shrink-0 mt-2">
-              <span className="font-semibold text-slate-700">ব্যবস্থাপনায়: Biddalok by NiceTrix | Developed by SoftDows</span>
+              <span className="font-semibold text-slate-700">ব্যবস্থাপনায়: BiddaCloud | Developer: S.M. ATIQUR RAHMAN</span>
               <span className="font-bold text-slate-900 bg-slate-100 px-3 py-0.5 rounded-full border border-slate-300">
                 পাতা ২/২ (সমাপ্ত)
               </span>

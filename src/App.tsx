@@ -169,7 +169,7 @@ export default function App() {
   }, [isAuthenticated]);
 
   React.useEffect(() => {
-    const appName = whiteLabel?.enabled && whiteLabel.appName ? whiteLabel.appName : (institution?.name || 'Biddalok ERP');
+    const appName = whiteLabel?.enabled && whiteLabel.appName ? whiteLabel.appName : (institution?.name || 'BiddaCloud');
     const appIcon = whiteLabel?.enabled && whiteLabel.appIcon ? whiteLabel.appIcon : (institution?.logoUrl || './icon.svg');
     
     document.title = appName;

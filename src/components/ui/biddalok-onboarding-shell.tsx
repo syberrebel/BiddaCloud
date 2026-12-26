@@ -235,8 +235,8 @@ export const BiddalokOnboardingShell: React.FC<BiddalokOnboardingShellProps> = (
                   <>
                     <span className="font-medium">
                       {isBn
-                        ? `বিদ্যালোক সংস্করণ ${formattedVersion}`
-                        : `Biddalok v${formattedVersion}`}
+                        ? `বিদ্যা ক্লাউড সংস্করণ ${formattedVersion}`
+                        : `BiddaCloud v${formattedVersion}`}
                     </span>
                     <span className="text-slate-400">{developerBrand}</span>
                   </>

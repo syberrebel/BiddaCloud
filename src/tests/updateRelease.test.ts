@@ -50,8 +50,8 @@ describe('PHASE 7: Updater, Installer, Signing & Rollback-Safe Release Suite', (
       expect(packageJson.version).toMatch(/^\d+\.\d+\.\d+$/);
     });
 
-    it('ensures canonical product name is "বিদ্যালোক"', () => {
-      expect(APP_CANONICAL_NAME).toBe('বিদ্যালোক');
+    it('ensures canonical product name is "বিদ্যা ক্লাউড"', () => {
+      expect(APP_CANONICAL_NAME).toBe('বিদ্যা ক্লাউড');
       expect(CANONICAL_APP_DATA_DIR).toBe('Biddalok by SoftDows');
     });
 

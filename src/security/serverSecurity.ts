@@ -59,9 +59,19 @@ export function validateOriginAndCsrf(req: Request, res: Response, next: NextFun
     }
   }
 
-  // If origin is specified, verify against trusted list or loopback
+  // If origin is specified, verify against trusted list, loopback, or same request host
   if (origin && typeof origin === 'string') {
-    const isAllowed = isOriginTrusted(origin);
+    let isSameHost = false;
+    try {
+      const originHost = new URL(origin).host;
+      const rawForwardedHost = req.headers['x-forwarded-host'];
+      const requestHost = (Array.isArray(rawForwardedHost) ? rawForwardedHost[0] : rawForwardedHost)?.split(',')[0].trim()
+        || req.headers['host'];
+      isSameHost = Boolean(requestHost && originHost === requestHost);
+    } catch {
+      isSameHost = false;
+    }
+    const isAllowed = isOriginTrusted(origin) || isSameHost;
     if (!isAllowed) {
       recordSecurityEvent({
         eventType: 'ORIGIN_BLOCKED',

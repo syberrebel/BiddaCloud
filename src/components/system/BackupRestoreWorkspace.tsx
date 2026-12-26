@@ -390,7 +390,7 @@ export const BackupRestoreWorkspace: React.FC<BackupRestoreWorkspaceProps> = ({
             suggestedName: fileName,
             types: [
               {
-                description: 'Biddalok Encrypted Archive (.bdlk)',
+                description: 'BiddaCloud Encrypted Archive (.bdlk)',
                 accept: {
                   'application/octet-stream': ['.bdlk', '.bak'],
                 },
@@ -708,7 +708,7 @@ export const BackupRestoreWorkspace: React.FC<BackupRestoreWorkspaceProps> = ({
               </span>
             </h3>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-              {institution?.nameBn || institution?.name || (isBn ? 'বিদ্যালোক ইআরপি' : 'Biddalok ERP')}
+              {institution?.nameBn || institution?.name || (isBn ? 'বিদ্যা ক্লাউড' : 'BiddaCloud')}
               {institution?.eiin ? ` • EIIN: ${fmtNum(institution.eiin, isBn)}` : ''}
             </p>
           </div>
@@ -1441,7 +1441,7 @@ export const BackupRestoreWorkspace: React.FC<BackupRestoreWorkspaceProps> = ({
                       <div>
                         <span className="text-slate-400 block">{isBn ? 'প্রতিষ্ঠান' : 'Institution'}</span>
                         <strong className="text-slate-800 dark:text-slate-100">
-                          {envelopeInspection.manifest.institutionName || 'Biddalok'}
+                          {envelopeInspection.manifest.institutionName || 'BiddaCloud'}
                         </strong>
                       </div>
                       <div>

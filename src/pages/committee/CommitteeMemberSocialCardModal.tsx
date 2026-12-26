@@ -68,7 +68,7 @@ export const CommitteeMemberSocialCardModal: React.FC<CommitteeMemberSocialCardM
  ctx.textAlign = 'center';
  ctx.fillStyle = '#ffffff';
  ctx.font = '700 46px "Hind Siliguri", Arial, sans-serif';
- const instName = institution?.nameBn || institution?.name || 'বিদ্যালোক উচ্চ বিদ্যালয়';
+ const instName = institution?.nameBn || institution?.name || 'বিদ্যা ক্লাউড উচ্চ বিদ্যালয়';
  ctx.fillText(instName.toUpperCase(), 540, 145);
 
  ctx.font = '500 24px "Hind Siliguri", Arial, sans-serif';
@@ -165,7 +165,7 @@ export const CommitteeMemberSocialCardModal: React.FC<CommitteeMemberSocialCardM
 
  ctx.fillStyle = '#ffffff';
  ctx.font = '700 20px "Hind Siliguri", Arial, sans-serif';
- ctx.fillText('বিদ্যালোক শিক্ষা ব্যবস্থাপনা', 540, 953);
+ ctx.fillText('বিদ্যা ক্লাউড শিক্ষা ব্যবস্থাপনা', 540, 953);
  };
 
  if (member.photo) {

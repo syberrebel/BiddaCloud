@@ -392,7 +392,7 @@ export const CommitteeArchiveView: React.FC<CommitteeArchiveViewProps> = ({
 
         {/* Official Footer Note */}
         <div className="hidden print:flex mt-8 pt-3 border-t border-slate-300 items-center justify-between text-[10px] text-slate-400 p-6 pt-2">
-          <span>বিদ্যালোক এডুকেশন ম্যানেজমেন্ট সিস্টেম • ঐতিহাসিক আর্কাইভ রেজিস্টার</span>
+          <span>বিদ্যা ক্লাউড এডুকেশন ম্যানেজমেন্ট সিস্টেম • ঐতিহাসিক আর্কাইভ রেজিস্টার</span>
           <span>মুদ্রণের তারিখ: {new Date().toLocaleDateString('bn-BD')}</span>
         </div>
       </div>

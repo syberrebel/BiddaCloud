@@ -138,18 +138,18 @@ export function generateBinaryRollbackPlan(
 } {
   return {
     steps: [
-      '1. Exit and terminate any running Biddalok application process.',
+      '1. Exit and terminate any running BiddaCloud application process.',
       `2. Download or locate the verified previous installer: ${installerFileName || `Biddalok-Setup-${previousVersion}.exe`}.`,
       '3. Run the installer in "Upgrade / Keep Data" mode.',
       '4. Do NOT select "Clean Install / Wipe Data" so that existing student database is preserved.',
-      `5. Launch Biddalok and verify that version displays v${previousVersion}.`
+      `5. Launch BiddaCloud and verify that version displays v${previousVersion}.`
     ],
     stepsBn: [
-      '১. যদি কোনো বিদ্যালোক প্রসেস চালু থাকে তা সম্পূর্ণ বন্ধ করুন।',
+      '১. যদি কোনো বিদ্যা ক্লাউড প্রসেস চালু থাকে তা সম্পূর্ণ বন্ধ করুন।',
       `২. পূর্বের পরিচিত স্থিতিশীল ভার্সনের অফিসিয়াল ইন্সটলার সংগ্রহ করুন: ${installerFileName || `Biddalok-Setup-${previousVersion}.exe`}।`,
       '৩. ইন্সটলার চালু করে "পূর্বের সকল তথ্য অক্ষত রাখুন (Keep Data)" অপশন নির্বাচন করুন।',
       '৪. কোনো অবস্থাতেই "Fresh Install / Wipe Data" নির্বাচন করবেন না, যাতে শিক্ষার্থীর ডাটাবেজ অক্ষত থাকে।',
-      `৫. বিদ্যালোক ওপেন করুন এবং ভার্সন v${previousVersion} সফলভাবে চালু হয়েছে কি না নিশ্চিত করুন।`
+      `৫. বিদ্যা ক্লাউড ওপেন করুন এবং ভার্সন v${previousVersion} সফলভাবে চালু হয়েছে কি না নিশ্চিত করুন।`
     ],
     safetyNotes: [
       'Your IndexedDB & institutional database will remain intact in %APPDATA%\\Biddalok by SoftDows.',

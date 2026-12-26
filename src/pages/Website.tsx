@@ -508,7 +508,7 @@ export const Website: React.FC = () => {
       <ModulePageHeader
         icon={<Globe className="w-5 h-5 text-emerald-700" />}
         title="ওয়েবসাইট ম্যানেজমেন্ট"
-        subtitle="বিদ্যালোক ডাটাবেজ থেকে অনুমোদিত ও নিরাপদ পাবলিক প্রাতিষ্ঠানিক ওয়েবসাইট ব্যবস্থাপনা, প্রিভিউ ও ডিপ্লয়মেন্ট।"
+        subtitle="বিদ্যা ক্লাউড ডাটাবেজ থেকে অনুমোদিত ও নিরাপদ পাবলিক প্রাতিষ্ঠানিক ওয়েবসাইট ব্যবস্থাপনা, প্রিভিউ ও ডিপ্লয়মেন্ট।"
         badge={statusBadge}
         actions={
           <div className="flex items-center gap-2">
@@ -1740,14 +1740,14 @@ export const Website: React.FC = () => {
             </div>
           </div>
 
-          {/* Deployment Mode B: Full Biddalok Hosting */}
+          {/* Deployment Mode B: Full BiddaCloud Hosting */}
           <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4 h-fit">
             <div>
               <h2 className="text-sm font-bold text-slate-900">
-                মোড-খ: সম্পূর্ণ বিদ্যালোক কাস্টম হোস্টিং (Public + Protected App)
+                মোড-খ: সম্পূর্ণ বিদ্যা ক্লাউড কাস্টম হোস্টিং (Public + Protected App)
               </h2>
               <p className="text-[11px] text-slate-500 mt-0.5">
-                একই Node.js সার্ভারে লগইনবিহীন পাবলিক ওয়েবসাইট এবং রোল-ভিত্তিক সুরক্ষিত বিদ্যালোক অ্যাপ।
+                একই Node.js সার্ভারে লগইনবিহীন পাবলিক ওয়েবসাইট এবং রোল-ভিত্তিক সুরক্ষিত বিদ্যা ক্লাউড অ্যাপ।
               </p>
             </div>
 
@@ -1781,7 +1781,7 @@ export const Website: React.FC = () => {
               <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 space-y-1">
                 <div className="font-bold text-slate-900">সামঞ্জস্যপূর্ণ হোস্টিং প্রোফাইল:</div>
                 <div>• Node.js 20+ VPS / Docker (<code>deployment/Dockerfile</code>) অথবা রিভার্স-প্রক্সি (Nginx/Caddy + TLS)।</div>
-                <div>• সাধারণ PHP শেয়ার্ড হোস্টিং-এ সম্পূর্ণ বিদ্যালোক ব্যাকএন্ড চলবে না — সেক্ষেত্রে উপরের <strong>মোড-ক (স্ট্যাটিক ZIP / Cloudflare Pages)</strong> ব্যবহার করুন।</div>
+                <div>• সাধারণ PHP শেয়ার্ড হোস্টিং-এ সম্পূর্ণ বিদ্যা ক্লাউড ব্যাকএন্ড চলবে না — সেক্ষেত্রে উপরের <strong>মোড-ক (স্ট্যাটিক ZIP / Cloudflare Pages)</strong> ব্যবহার করুন।</div>
               </div>
             </div>
           </div>

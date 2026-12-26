@@ -73,7 +73,7 @@ export const selectCustomDatabaseLocation = async (): Promise<{ success: boolean
 
   return {
     success: false,
-    error: 'Custom locations require Biddalok Desktop App.',
+    error: 'Custom locations require BiddaCloud Desktop App.',
   };
 };
 
@@ -86,7 +86,7 @@ export const openDatabaseFolder = async (): Promise<{ success: boolean; error?: 
       return { success: false, error: e?.message };
     }
   }
-  return { success: false, error: 'Available in Biddalok Desktop App.' };
+  return { success: false, error: 'Available in BiddaCloud Desktop App.' };
 };
 
 // --- SQL Command Boundary (Phase 02) ---

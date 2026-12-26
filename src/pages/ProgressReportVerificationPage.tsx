@@ -217,7 +217,7 @@ export const ProgressReportVerificationPage: React.FC = () => {
         ? institution?.nameBn || institution?.name
         : institution?.name || institution?.nameBn
       : decodedSnapshot?.i || institution?.nameBn || institution?.name) ||
-    (isBn ? 'বিদ্যালোক ফলাফল যাচাই পোর্টাল' : 'Biddalok Result Verification');
+    (isBn ? 'বিদ্যা ক্লাউড ফলাফল যাচাই পোর্টাল' : 'BiddaCloud Result Verification');
 
   const instEiin = liveVerification ? institution?.eiin : decodedSnapshot?.eiin || institution?.eiin;
 

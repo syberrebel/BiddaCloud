@@ -544,9 +544,8 @@ export const SystemAdmin: React.FC = () => {
       {/* TAB 5: About & Support */}
       {activeTab === 'about' && (
         <div className="space-y-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            
-            {/* Developer Card: Ansar Ahammad */}
+          <div className="max-w-xl">
+            {/* Developer & Designer Card: S.M. ATIQUR RAHMAN */}
             <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm space-y-4">
               <div className="flex items-start justify-between border-b border-slate-100 dark:border-slate-800 pb-4">
                 <div className="flex items-center gap-3.5">
@@ -558,152 +557,42 @@ export const SystemAdmin: React.FC = () => {
                       {isBn ? BN_DICT['lead_developer_founder'] : EN_DICT['lead_developer_founder']}
                     </span>
                     <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
-                      Ansar Ahammad
+                      S.M. ATIQUR RAHMAN
                     </h3>
-                    <p className="text-xs font-medium text-slate-500">SoftDows Software</p>
+                    <p className="text-xs font-medium text-slate-500">BiddaCloud (বিদ্যা ক্লাউড)</p>
                   </div>
                 </div>
 
                 <span className="bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 text-[10px] px-2.5 py-1 rounded-full font-bold border border-indigo-200 dark:border-indigo-800">
-                  SoftDows
+                  BiddaCloud
                 </span>
               </div>
 
               <div className="space-y-2.5 text-xs">
-                {/* Phone */}
-                <div className="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
-                  <div className="flex items-center gap-2.5 min-w-0">
-                    <Phone className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <div>
-                      <span className="text-[10px] text-slate-400 uppercase font-semibold block">{isBn ? BN_DICT['helpline'] : EN_DICT['helpline']}</span>
-                      <span className="font-mono font-bold text-slate-900 dark:text-slate-100 text-xs">01813011052</span>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    <button
-                      onClick={() => handleCopy('01813011052', 'dev_phone')}
-                      className="p-1.5 rounded-lg bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:text-indigo-600 border border-slate-200 dark:border-slate-600"
-                      title="Copy"
-                    >
-                      {copiedKey === 'dev_phone' ? <Check className="w-3.5 h-3.5 text-emerald-500" /> : <Copy className="w-3.5 h-3.5" />}
-                    </button>
-                    <a
-                      href="tel:01813011052"
-                      className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3 py-1.5 rounded-lg"
-                    >
-                      {isBn ? BN_DICT['call'] : EN_DICT['call']}
-                    </a>
-                  </div>
-                </div>
-
                 {/* Email */}
                 <div className="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
                   <div className="flex items-center gap-2.5 min-w-0">
                     <Mail className="w-4 h-4 text-sky-500 shrink-0" />
                     <div className="min-w-0">
                       <span className="text-[10px] text-slate-400 uppercase font-semibold block">{isBn ? BN_DICT['email'] : EN_DICT['email']}</span>
-                      <span className="font-medium text-slate-800 dark:text-slate-200 truncate block text-xs">ahammadansar75@gmail.com</span>
+                      <span className="font-medium text-slate-800 dark:text-slate-200 truncate block text-xs">atiqurbd123@gmail.com</span>
                     </div>
                   </div>
                   <div className="flex items-center gap-1.5 shrink-0">
                     <button
-                      onClick={() => handleCopy('ahammadansar75@gmail.com', 'dev_email')}
+                      onClick={() => handleCopy('atiqurbd123@gmail.com', 'dev_email')}
                       className="p-1.5 rounded-lg bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:text-indigo-600 border border-slate-200 dark:border-slate-600"
                       title="Copy"
                     >
                       {copiedKey === 'dev_email' ? <Check className="w-3.5 h-3.5 text-emerald-500" /> : <Copy className="w-3.5 h-3.5" />}
                     </button>
                     <a
-                      href="mailto:ahammadansar75@gmail.com"
+                      href="mailto:atiqurbd123@gmail.com"
                       className="bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs px-3 py-1.5 rounded-lg"
                     >
                       {isBn ? BN_DICT['mail'] : EN_DICT['mail']}
                     </a>
                   </div>
-                </div>
-
-                {/* WhatsApp & Community Links */}
-                <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 text-xs flex-wrap">
-                  <a
-                    href="https://chat.whatsapp.com/HCpCjSpDapk2fipq1BB9zi"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-emerald-600 dark:text-emerald-400 font-bold hover:underline flex items-center gap-1"
-                  >
-                    <MessageSquare className="w-3.5 h-3.5" />
-                    <span>হোয়াটসঅ্যাপ কমিউনিটি</span>
-                  </a>
-                  <a
-                    href="https://www.facebook.com/biddaloklive/"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-blue-600 dark:text-blue-400 font-bold hover:underline flex items-center gap-1"
-                  >
-                    <Globe className="w-3.5 h-3.5" />
-                    <span>ফেসবুক পেইজ</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            {/* Educational Consultant Card: Md. Khairul Alam */}
-            <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm space-y-4">
-              <div className="flex items-start justify-between border-b border-slate-100 dark:border-slate-800 pb-4">
-                <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-600 to-teal-700 text-white flex items-center justify-center font-black text-xl shadow-md shrink-0">
-                    <BookOpen className="w-6 h-6" />
-                  </div>
-                  <div>
-                    <span className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider block">
-                      {isBn ? BN_DICT['educational_advisor'] : EN_DICT['educational_advisor']}
-                    </span>
-                    <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
-                      মোঃ খায়রুল আলম
-                    </h3>
-                    <p className="text-xs font-medium text-slate-500">সিনিয়র শিক্ষক, আজিয়ারা উচ্চ বিদ্যালয়</p>
-                  </div>
-                </div>
-
-                <span className="bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-[10px] px-2.5 py-1 rounded-full font-bold border border-emerald-200 dark:border-emerald-800">
-                  Advisor
-                </span>
-              </div>
-
-              <div className="space-y-2.5 text-xs">
-                {/* Phone */}
-                <div className="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
-                  <div className="flex items-center gap-2.5 min-w-0">
-                    <Phone className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <div>
-                      <span className="text-[10px] text-slate-400 uppercase font-semibold block">{isBn ? BN_DICT['phone'] : EN_DICT['phone']}</span>
-                      <span className="font-mono font-bold text-slate-900 dark:text-slate-100 text-xs">01822801957</span>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    <button
-                      onClick={() => handleCopy('01822801957', 'adv_phone')}
-                      className="p-1.5 rounded-lg bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:text-indigo-600 border border-slate-200 dark:border-slate-600"
-                      title="Copy"
-                    >
-                      {copiedKey === 'adv_phone' ? <Check className="w-3.5 h-3.5 text-emerald-500" /> : <Copy className="w-3.5 h-3.5" />}
-                    </button>
-                    <a
-                      href="tel:01822801957"
-                      className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3 py-1.5 rounded-lg"
-                    >
-                      {isBn ? BN_DICT['call'] : EN_DICT['call']}
-                    </a>
-                  </div>
-                </div>
-
-                {/* Acknowledgement note */}
-                <div className="p-3 bg-emerald-50/50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200/50 dark:border-emerald-900/40 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                  {isBn ? BN_DICT['special_appreciation_for_contr'] : EN_DICT['special_appreciation_for_contr']}
-                </div>
-
-                <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-500">
-                  <span>{isBn ? BN_DICT['school'] : EN_DICT['school']}</span>
-                  <strong className="text-slate-800 dark:text-slate-200">আজিয়ারা উচ্চ বিদ্যালয়</strong>
                 </div>
               </div>
             </div>

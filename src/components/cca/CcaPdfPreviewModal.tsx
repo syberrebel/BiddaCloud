@@ -133,7 +133,7 @@ export const CcaPdfPreviewModal: React.FC<CcaPdfPreviewModalProps> = ({
         <div className="px-5 py-2 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500 shrink-0">
           <span>* অফলাইন ফন্টে শতভাগ সঠিক বাংলা যুক্তবর্ণে প্রস্তুতকৃত</span>
           <div className="flex items-center gap-3">
-            <span className="font-medium text-emerald-700">বিদ্যালোক এডুকেশন সফটওয়্যার</span>
+            <span className="font-medium text-emerald-700">বিদ্যা ক্লাউড এডুকেশন সফটওয়্যার</span>
             <button
               type="button"
               onClick={onClose}

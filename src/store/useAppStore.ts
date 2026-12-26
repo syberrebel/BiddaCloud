@@ -5884,7 +5884,7 @@ export const useAppStore = create<AppState>()(
  const state = get();
  const exportData = {
       version: APP_VERSION,
-      appName: 'Biddalok ERP',
+      appName: 'BiddaCloud',
  exportDate: new Date().toISOString(),
  institution: state.institution || defaultInstitution,
  students: state.students || [],

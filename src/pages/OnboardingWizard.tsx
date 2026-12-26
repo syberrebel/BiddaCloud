@@ -732,8 +732,8 @@ export default function OnboardingWizard() {
     whiteLabel?.enabled && whiteLabel.appName
       ? whiteLabel.appName
       : isBn
-      ? instNameBn.trim() || instName.trim() || 'বিদ্যালোক ইআরপি'
-      : instName.trim() || instNameBn.trim() || 'Biddalok ERP';
+      ? instNameBn.trim() || instName.trim() || 'বিদ্যা ক্লাউড'
+      : instName.trim() || instNameBn.trim() || 'BiddaCloud';
 
   const previewLogo =
     whiteLabel?.enabled && whiteLabel.appIcon

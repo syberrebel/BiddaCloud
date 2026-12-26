@@ -146,7 +146,7 @@ export async function checkForAppUpdates(): Promise<UpdateCheckResult> {
     const releaseInfo: UpdateReleaseInfo = {
       version: remoteVersion,
       releaseDate: data.published_at ? new Date(data.published_at).toLocaleDateString('bn-BD') : 'সম্প্রতি প্রকাশিত',
-      name: data.name || `বিদ্যালোক ভার্সন ${remoteVersion}`,
+      name: data.name || `বিদ্যা ক্লাউড ভার্সন ${remoteVersion}`,
       body: data.body || 'নতুন ফিচার এবং পারফরম্যান্স অপ্টিমাইজেশন যুক্ত করা হয়েছে।',
       downloadUrl,
       assetName,

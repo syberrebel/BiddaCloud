@@ -674,7 +674,7 @@ ${buildEducationalOrgJsonLd(bundle)}
       </div>
       <div class="footer-bottom">
         <span>© ${toBnDigits(new Date().getFullYear())} ${escapeHtml(inst.nameBn)}</span>
-        <span>${escapeHtml(bundle.appearance.footerNoteBn || 'Biddalok Institutional Publication')}</span>
+        <span>${escapeHtml(bundle.appearance.footerNoteBn || 'BiddaCloud Institutional Publication')}</span>
       </div>
     </div>
   </footer>

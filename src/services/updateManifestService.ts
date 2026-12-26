@@ -85,10 +85,10 @@ export function validateUpdateManifest(manifest: any): {
     minCompatibleSchemaVersion: minSchema,
     minSupportedAppVersion: manifest.minSupportedAppVersion || MIN_SUPPORTED_APP_VERSION,
     publisher: {
-      name: manifest.publisher?.name || 'Ansar Ahammad',
-      organization: manifest.publisher?.organization || 'SoftDows',
-      website: manifest.publisher?.website || 'https://softdows.com/biddalok',
-      publicKeyId: manifest.publisher?.publicKeyId || 'softdows-release-key-2026'
+      name: manifest.publisher?.name || 'S.M. ATIQUR RAHMAN',
+      organization: manifest.publisher?.organization || 'BiddaCloud',
+      website: manifest.publisher?.website || '',
+      publicKeyId: manifest.publisher?.publicKeyId || 'biddacloud-release-key-2026'
     },
     assets: {
       installer: {

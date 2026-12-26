@@ -181,7 +181,7 @@ export async function deployStaticFilesToGithub(
     ...files,
     [MANIFEST_PATH]: JSON.stringify(
       {
-        generator: 'Biddalok Static Site Builder',
+        generator: 'BiddaCloud Static Site Builder',
         managedPaths: currentManagedPaths,
       },
       null,

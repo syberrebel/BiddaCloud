@@ -116,7 +116,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       ? whiteLabel.appName
       : institution?.nameBn && language === 'bn'
       ? institution.nameBn
-      : institution?.name || 'Biddalok';
+      : institution?.name || 'BiddaCloud';
   const appIcon =
     whiteLabel?.enabled && whiteLabel.appIcon
       ? whiteLabel.appIcon
@@ -658,7 +658,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
             <div className="flex items-center justify-between gap-2 px-1">
               <div className="min-w-0">
                 <p className="font-semibold text-slate-300 text-[11px] truncate">
-                  {isBn ? 'বিদ্যালোক ERP' : 'Biddalok ERP'}
+                  {isBn ? 'বিদ্যা ক্লাউড' : 'BiddaCloud'}
                 </p>
                 <p className="text-slate-500 text-[10px] font-mono">v{appVersion}</p>
               </div>

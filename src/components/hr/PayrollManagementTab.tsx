@@ -46,7 +46,7 @@ export const PayrollManagementTab: React.FC = () => {
     sheet: any;
   } | null>(null);
 
-  const appName = whiteLabel?.enabled && whiteLabel.appName ? whiteLabel.appName : (institution?.name || 'Biddalok ERP');
+  const appName = whiteLabel?.enabled && whiteLabel.appName ? whiteLabel.appName : (institution?.name || 'BiddaCloud');
 
   const formatMonthNameBn = (ym: string) => {
     const [yr, mo] = ym.split('-');

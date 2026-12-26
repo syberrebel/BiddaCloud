@@ -783,7 +783,7 @@ export async function createFullInstitutionBackup(password: string): Promise<{
   const institutionName =
     (inst?.nameBn && String(inst.nameBn).trim()) ||
     (inst?.name && String(inst.name).trim()) ||
-    'বিদ্যালোক শিক্ষা প্রতিষ্ঠান';
+    'বিদ্যা ক্লাউড শিক্ষা প্রতিষ্ঠান';
   const institutionNameEn = (inst?.name && String(inst.name).trim()) || '';
   const institutionIdentifier =
     (inst?.eiin && String(inst.eiin).trim()) ||
@@ -1006,7 +1006,7 @@ export async function validateBackupArchive(
         isValid: false,
         isCompatible: false,
         errors: [
-          `Archive from a newer incompatible schema version (Archive: v${manifest.schemaVersion}, App: v${CURRENT_SCHEMA_VERSION}). Please update Biddalok first.`,
+          `Archive from a newer incompatible schema version (Archive: v${manifest.schemaVersion}, App: v${CURRENT_SCHEMA_VERSION}). Please update BiddaCloud first.`,
         ],
       };
     }
@@ -1506,7 +1506,7 @@ export async function createLocalSafetySnapshot(
       institutionName:
         (inst?.nameBn && String(inst.nameBn).trim()) ||
         (inst?.name && String(inst.name).trim()) ||
-        'বিদ্যালোক ডাটাবেজ',
+        'বিদ্যা ক্লাউড ডাটাবেজ',
       institutionIdentifier: inst?.eiin || inst?.schoolCode || 'LOCAL',
       totalRecords,
       mediaCount,

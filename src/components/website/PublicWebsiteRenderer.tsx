@@ -1345,7 +1345,7 @@ export const PublicWebsiteRenderer: React.FC<PublicWebsiteRendererProps> = ({
                   className="inline-flex items-center gap-1 text-slate-400 hover:text-white mt-2 cursor-pointer"
                 >
                   <Lock className="w-3 h-3" />
-                  <span>বিদ্যালোক অ্যাডমিন লগইন</span>
+                  <span>বিদ্যা ক্লাউড অ্যাডমিন লগইন</span>
                   <ExternalLink className="w-3 h-3" />
                 </button>
               )}
@@ -1358,7 +1358,7 @@ export const PublicWebsiteRenderer: React.FC<PublicWebsiteRendererProps> = ({
             <span>
               © {toBnDigits(new Date().getFullYear())} {inst.nameBn}
             </span>
-            <span>{bundle.appearance.footerNoteBn || 'বিদ্যালোক প্রাতিষ্ঠানিক ওয়েব পোর্টাল'}</span>
+            <span>{bundle.appearance.footerNoteBn || 'বিদ্যা ক্লাউড প্রাতিষ্ঠানিক ওয়েব পোর্টাল'}</span>
           </div>
         </div>
       </footer>

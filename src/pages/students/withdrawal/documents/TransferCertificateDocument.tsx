@@ -337,7 +337,7 @@ export const TransferCertificateDocument: React.FC<TransferCertificateDocumentPr
             style={{ width: '92px', minHeight: '28px', backgroundColor: '#b4c6e7' }}
           />
           <span className="px-3 py-1 text-slate-800 font-medium">
-            Prepared by Biddalok – Education Management System (Biddalok.com)
+            Prepared by BiddaCloud – Education Management System (BiddaCloud.com)
           </span>
         </div>
         {inst.website && (

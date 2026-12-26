@@ -16,9 +16,9 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'icon.png', 'icon.ico', 'fonts/**/*.woff2', 'fonts/**/*.ttf'],
         manifest: {
           id: `com.softdows.biddalok`,
-          name: 'Biddalok',
-          short_name: 'Biddalok',
-          description: `Biddalok by SoftDows v${pkg.version} - School & Institution Management`,
+          name: 'BiddaCloud',
+          short_name: 'BiddaCloud',
+          description: `BiddaCloud by S.M. ATIQUR RAHMAN v${pkg.version} - School & Institution Management`,
           theme_color: '#ffffff',
           icons: [
             {
@@ -57,6 +57,9 @@ export default defineConfig(() => {
       },
     },
     server: {
+      host: '0.0.0.0',
+      port: 3000,
+      allowedHosts: true,
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
