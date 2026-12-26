@@ -18,6 +18,11 @@ export const APP_AUTHOR = 'S.M. ATIQUR RAHMAN';
 export const APP_WEBSITE = '';
 export const APP_CONTACT_PHONE = '';
 export const APP_CONTACT_EMAIL = 'atiqurbd123@gmail.com';
+export const APP_CONTACT_FACEBOOK = 'https://www.facebook.com/syberrebel';
+export const APP_CONTACT_FACEBOOK_GROUP = 'https://www.facebook.com/share/g/19BLj7oUzc/';
+export const APP_CONTACT_WHATSAPP_GROUP = 'https://chat.whatsapp.com/GI8PfjrmosGIkud6sMHXCu';
+export const APP_DEVELOPER_PHOTO_URL = 'https://raw.githubusercontent.com/syberrebel/Email-Signature/main/IMG_20231223_224956.jpg';
+export const APP_LOGO_URL = './biddacloud-logo.png';
 
 /**
  * Canonical Schema Versioning for Migration & Compatibility Gates

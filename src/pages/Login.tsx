@@ -4,6 +4,7 @@ import { useAuthStore, getRememberedLoginUsername } from '../store/useAuthStore'
 import { useAppStore } from '../store/useAppStore';
 import { validatePassword, MIN_PASSWORD_LENGTH } from '../security/passwordPolicy';
 import { APP_VERSION } from '../constants/version';
+import { APP_LOGO_URL } from '../version';
 import { BiddalokSignInCard } from '../components/ui/biddalok-signin-card';
 
 export default function Login() {
@@ -49,7 +50,7 @@ export default function Login() {
   const logo =
     whiteLabel?.enabled && whiteLabel.appIcon
       ? whiteLabel.appIcon
-      : institution?.logoUrl || institution?.logo || null;
+      : institution?.logoUrl || institution?.logo || APP_LOGO_URL;
 
   const institutionSubtitle = isBn
     ? institution?.addressBn || institution?.address || ''

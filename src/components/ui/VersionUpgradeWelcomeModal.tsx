@@ -99,7 +99,7 @@ export const VersionUpgradeWelcomeModal: React.FC = () => {
     <div className="fixed inset-0 z-[100] bg-slate-950/60 backdrop-blur-[2px] flex items-center justify-center p-4">
       <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl w-full max-w-lg overflow-hidden">
         {/* Clean Institutional Celebration Header */}
-        <div className="px-6 py-5 bg-gradient-to-r from-emerald-700 to-teal-700 text-white relative">
+        <div className="px-6 py-5 bg-gradient-to-r from-[#0e335c] via-[#05568c] to-[#0d9488] text-white relative">
           <button
             type="button"
             onClick={handleDismiss}
@@ -109,7 +109,7 @@ export const VersionUpgradeWelcomeModal: React.FC = () => {
             <X className="w-4 h-4" />
           </button>
 
-          <div className="flex items-center gap-2 text-emerald-100 text-xs font-semibold mb-1.5">
+          <div className="flex items-center gap-2 text-amber-200 text-xs font-semibold mb-1.5">
             <Sparkles className="w-4 h-4 text-amber-300 shrink-0" />
             <span>
               {previousVersion
@@ -127,7 +127,7 @@ export const VersionUpgradeWelcomeModal: React.FC = () => {
               ? `বিদ্যা ক্লাউড v${APP_VERSION}-এ স্বাগতম!`
               : `Welcome to BiddaCloud v${APP_VERSION}!`}
           </h2>
-          <p className="text-xs text-emerald-50/90 mt-1 leading-relaxed">
+          <p className="text-xs text-sky-100/90 mt-1 leading-relaxed">
             {isBn
               ? 'আপনার সফটওয়্যারটি সর্বশেষ সংস্করণে হালনাগাদ হয়েছে। এখন আরও নির্ভুল ও দ্রুত কাজ করতে পারবেন।'
               : 'Your workspace has been updated smoothly to the latest release with improved accuracy and speed.'}
@@ -143,7 +143,7 @@ export const VersionUpgradeWelcomeModal: React.FC = () => {
             <ul className="space-y-2">
               {highlights.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2.5 text-xs text-slate-700 leading-relaxed">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-teal-600 shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -165,7 +165,7 @@ export const VersionUpgradeWelcomeModal: React.FC = () => {
           <button
             type="button"
             onClick={handleDismiss}
-            className="inline-flex items-center gap-1.5 px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-2xs transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-2xs transition-colors cursor-pointer"
           >
             <span>{isBn ? 'কাজ শুরু করুন' : 'Continue to Workspace'}</span>
             <ArrowRight className="w-3.5 h-3.5" />

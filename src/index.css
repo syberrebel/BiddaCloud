@@ -10,33 +10,33 @@
   --font-bengali: 'Noto Serif Bengali', 'Kalpurush', 'SolaimanLipi', 'Noto Sans Bengali', sans-serif;
   --font-english: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
-  /* Biddalok Unified Kestrel-Inspired Semantic Tokens */
-  --background: 210 25% 97.5%;
-  --foreground: 222.2 47.4% 11.2%;
+  /* BiddaCloud Unified Ocean-Navy & Cerulean Semantic Tokens */
+  --background: 210 35% 97.5%;
+  --foreground: 213 60% 15%;
   --card: 0 0% 100%;
-  --card-foreground: 222.2 47.4% 11.2%;
+  --card-foreground: 213 60% 15%;
   --popover: 0 0% 100%;
-  --popover-foreground: 222.2 47.4% 11.2%;
-  --primary: 239 74% 56%;
+  --popover-foreground: 213 60% 15%;
+  --primary: 202 96% 35%;
   --primary-foreground: 210 40% 98%;
-  --secondary: 210 30% 95%;
-  --secondary-foreground: 222.2 47.4% 11.2%;
-  --muted: 210 30% 95%;
-  --muted-foreground: 215.4 16.3% 44%;
-  --accent: 173.4 80.4% 36%;
+  --secondary: 207 35% 94.5%;
+  --secondary-foreground: 213 60% 15%;
+  --muted: 207 35% 94.5%;
+  --muted-foreground: 214 20% 42%;
+  --accent: 174 84% 32%;
   --accent-foreground: 210 40% 98%;
   --destructive: 346.8 77.2% 49.8%;
   --destructive-foreground: 210 40% 98%;
-  --border: 214.3 26% 89%;
-  --input: 214.3 26% 89%;
-  --ring: 239 74% 56%;
+  --border: 212 28% 88%;
+  --input: 212 28% 88%;
+  --ring: 202 96% 35%;
   --radius: 0.75rem;
 
   /* Surface hierarchy & density variables */
-  --surface-canvas: #f8fafc;
+  --surface-canvas: #f4f7fb;
   --surface-panel: #ffffff;
-  --surface-subtle: #f1f5f9;
-  --border-hairline: rgba(15, 23, 42, 0.09);
+  --surface-subtle: #edf3f9;
+  --border-hairline: rgba(14, 51, 92, 0.1);
   --density-pad-y: 0.5rem;
   --density-pad-x: 0.75rem;
   --density-control-h: 2.25rem;
@@ -46,30 +46,30 @@
 
 .dark {
   color-scheme: dark;
-  --background: 222.2 47% 7.5%;
+  --background: 215 50% 7.5%;
   --foreground: 210 40% 96%;
-  --card: 222 40% 10.5%;
+  --card: 214 44% 11%;
   --card-foreground: 210 40% 96%;
-  --popover: 222 40% 11.5%;
+  --popover: 214 44% 12%;
   --popover-foreground: 210 40% 96%;
-  --primary: 238.7 83.5% 66.7%;
-  --primary-foreground: 222.2 47.4% 11.2%;
-  --secondary: 217.2 32.6% 16%;
+  --primary: 199 90% 52%;
+  --primary-foreground: 215 50% 10%;
+  --secondary: 214 34% 16%;
   --secondary-foreground: 210 40% 96%;
-  --muted: 217.2 32.6% 15.5%;
-  --muted-foreground: 215 20.2% 65.1%;
-  --accent: 172.5 66% 48%;
-  --accent-foreground: 222.2 47.4% 11.2%;
+  --muted: 214 34% 15.5%;
+  --muted-foreground: 212 22% 66%;
+  --accent: 173 72% 45%;
+  --accent-foreground: 215 50% 10%;
   --destructive: 346.8 77.2% 54%;
   --destructive-foreground: 210 40% 98%;
-  --border: 217.2 28% 19%;
-  --input: 217.2 28% 19%;
-  --ring: 238.7 83.5% 66.7%;
+  --border: 214 28% 19%;
+  --input: 214 28% 19%;
+  --ring: 199 90% 52%;
 
-  --surface-canvas: #0b1120;
-  --surface-panel: #111827;
-  --surface-subtle: #1e293b;
-  --border-hairline: rgba(148, 163, 184, 0.16);
+  --surface-canvas: #071322;
+  --surface-panel: #0c1d33;
+  --surface-subtle: #142a47;
+  --border-hairline: rgba(125, 179, 224, 0.18);
 }
 
 :root[data-density="compact"] {
@@ -156,6 +156,19 @@
   --color-border: hsl(var(--border));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
+
+  /* Remap primary indigo utilities to BiddaCloud Ocean-Navy / Cerulean brand scale */
+  --color-indigo-50: #f0f7fc;
+  --color-indigo-100: #e0f0fa;
+  --color-indigo-200: #bae0f5;
+  --color-indigo-300: #7cc4ed;
+  --color-indigo-400: #38a5e0;
+  --color-indigo-500: #0284c7;
+  --color-indigo-600: #026fb0;
+  --color-indigo-700: #05568c;
+  --color-indigo-800: #094570;
+  --color-indigo-900: #0e335c;
+  --color-indigo-950: #08203c;
 }
 
 /* Universal Typography Enforcement: Selected System Fonts across entire interface */
@@ -307,7 +320,7 @@ html.dark main {
 }
 
 html.dark main .bg-white:not([data-exact-sheet="true"]):not(.pdf-page-sheet):not(.print-sheet):not([data-exact-sheet="true"] *):not(.pdf-page-sheet *):not(.print-sheet *) {
-  background-color: #111827;
+  background-color: #0c1d33;
 }
 
 html.dark main .bg-slate-50:not([data-exact-sheet="true"]):not([data-exact-sheet="true"] *):not(.pdf-page-sheet *):not(.print-sheet *),
@@ -315,7 +328,7 @@ html.dark main .bg-slate-50\/70:not([data-exact-sheet="true"]):not([data-exact-s
 html.dark main .bg-slate-50\/80:not([data-exact-sheet="true"]):not([data-exact-sheet="true"] *):not(.pdf-page-sheet *),
 html.dark main .bg-slate-100:not([data-exact-sheet="true"]):not([data-exact-sheet="true"] *):not(.pdf-page-sheet *):not(.print-sheet *),
 html.dark main .bg-slate-100\/80:not([data-exact-sheet="true"]):not([data-exact-sheet="true"] *):not(.pdf-page-sheet *) {
-  background-color: #1e293b;
+  background-color: #142a47;
 }
 
 html.dark main .border-slate-200:not([data-exact-sheet="true"]):not([data-exact-sheet="true"] *):not(.pdf-page-sheet *),

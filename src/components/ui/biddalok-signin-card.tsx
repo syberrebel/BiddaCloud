@@ -16,8 +16,21 @@ import {
   ShieldCheck,
   HardDrive,
   Layers,
+  Users,
 } from 'lucide-react';
 import { toBengaliNumber } from '../../utils/bengaliUtils';
+import {
+  APP_LOGO_URL,
+  APP_CONTACT_FACEBOOK,
+  APP_CONTACT_FACEBOOK_GROUP,
+  APP_CONTACT_WHATSAPP_GROUP,
+} from '../../version';
+import {
+  FacebookIcon,
+  WhatsAppIcon,
+  DeveloperAvatar,
+  DeveloperSocialButtons,
+} from '../common/FacebookIcon';
 
 // Utility to merge conditional class names
 export const cn = (...classes: Array<string | false | null | undefined>) => {
@@ -122,8 +135,8 @@ const EDUCATION_ROUTES: Array<{
   {
     start: { nx: 0.50, ny: 0.46, delay: 0 }, // Dhaka -> Chattogram
     end: { nx: 0.75, ny: 0.67, delay: 2 },
-    color: '#4f46e5',
-    glow: 'rgba(79, 70, 229, 0.35)',
+    color: '#0284c7',
+    glow: 'rgba(2, 132, 199, 0.35)',
   },
   {
     start: { nx: 0.50, ny: 0.46, delay: 0.8 }, // Dhaka -> Rajshahi
@@ -134,8 +147,8 @@ const EDUCATION_ROUTES: Array<{
   {
     start: { nx: 0.50, ny: 0.46, delay: 1.5 }, // Dhaka -> Sylhet
     end: { nx: 0.72, ny: 0.31, delay: 3.5 },
-    color: '#4f46e5',
-    glow: 'rgba(79, 70, 229, 0.35)',
+    color: '#0e335c',
+    glow: 'rgba(14, 51, 92, 0.35)',
   },
   {
     start: { nx: 0.50, ny: 0.46, delay: 2.1 }, // Dhaka -> Khulna
@@ -146,20 +159,20 @@ const EDUCATION_ROUTES: Array<{
   {
     start: { nx: 0.27, ny: 0.38, delay: 3.0 }, // Rajshahi -> Rangpur
     end: { nx: 0.34, ny: 0.18, delay: 5.0 },
-    color: '#6366f1',
-    glow: 'rgba(99, 102, 241, 0.35)',
+    color: '#026fb0',
+    glow: 'rgba(2, 111, 176, 0.35)',
   },
   {
     start: { nx: 0.35, ny: 0.66, delay: 3.8 }, // Khulna -> Barishal
     end: { nx: 0.50, ny: 0.69, delay: 5.8 },
-    color: '#14b8a6',
-    glow: 'rgba(20, 184, 166, 0.35)',
+    color: '#f59e0b',
+    glow: 'rgba(245, 158, 11, 0.35)',
   },
   {
     start: { nx: 0.34, ny: 0.18, delay: 4.4 }, // Rangpur -> Mymensingh
     end: { nx: 0.52, ny: 0.30, delay: 6.4 },
-    color: '#4f46e5',
-    glow: 'rgba(79, 70, 229, 0.35)',
+    color: '#0284c7',
+    glow: 'rgba(2, 132, 199, 0.35)',
   },
 ];
 
@@ -276,7 +289,7 @@ export const EducationNetworkDotMap: React.FC = () => {
         ctx.arc(dot.x, dot.y, dot.radius, 0, Math.PI * 2);
         ctx.fillStyle = dot.isTeal
           ? `rgba(13, 148, 136, ${dot.opacity})`
-          : `rgba(79, 70, 229, ${dot.opacity})`;
+          : `rgba(2, 111, 176, ${dot.opacity})`;
         ctx.fill();
       }
 
@@ -515,7 +528,7 @@ export const BiddalokSignInCard: React.FC<BiddalokSignInCardProps> = ({
               className="mb-5"
             >
               {logo ? (
-                <div className="h-18 w-18 rounded-2xl bg-white p-2 border border-indigo-100 shadow-lg shadow-indigo-900/10 flex items-center justify-center">
+                <div className="h-24 w-24 rounded-2xl bg-white p-2 border border-sky-200/80 shadow-lg shadow-sky-950/10 flex items-center justify-center">
                   <img
                     src={logo}
                     alt={appName}
@@ -591,11 +604,24 @@ export const BiddalokSignInCard: React.FC<BiddalokSignInCardProps> = ({
             </motion.div>
 
             {!isWhiteLabel && (
-              <div className="flex items-center justify-between text-[11px] text-slate-500 pt-1 px-1">
-                <span className="font-medium">
-                  {isBn ? `বিদ্যা ক্লাউড সংস্করণ ${formattedVersion}` : `BiddaCloud v${formattedVersion}`}
-                </span>
-                <span className="text-slate-400">{developerBrand}</span>
+              <div className="space-y-2 pt-2.5 border-t border-slate-200/70 px-1">
+                <div className="flex items-center justify-between gap-2 text-[11px] text-slate-600">
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <DeveloperAvatar className="h-9 w-9 rounded-xl" />
+                    <div className="min-w-0 leading-tight">
+                      <span className="font-semibold text-slate-800 block truncate">
+                        {isBn ? `বিদ্যা ক্লাউড v${formattedVersion}` : `BiddaCloud v${formattedVersion}`}
+                      </span>
+                      <span className="text-[10px] text-slate-500 block truncate">{developerBrand}</span>
+                    </div>
+                  </div>
+                  <img
+                    src={APP_LOGO_URL}
+                    alt="BiddaCloud"
+                    className="h-7 w-7 rounded-md bg-white p-0.5 object-contain border border-slate-200 shrink-0"
+                  />
+                </div>
+                <DeveloperSocialButtons isBn={isBn} compact />
               </div>
             )}
           </div>
@@ -1044,7 +1070,7 @@ export const BiddalokSignInCard: React.FC<BiddalokSignInCardProps> = ({
           </div>
 
           {/* Bottom Security Footer */}
-          <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-2 text-[11px] text-slate-400">
+          <div className="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
             <span className="inline-flex items-center gap-1.5 text-slate-500">
               <ShieldCheck className="h-3.5 w-3.5 text-teal-600 shrink-0" />
               <span>
@@ -1054,9 +1080,37 @@ export const BiddalokSignInCard: React.FC<BiddalokSignInCardProps> = ({
               </span>
             </span>
             {!isWhiteLabel && (
-              <span className="md:hidden font-medium text-slate-400">
-                v{formattedVersion}
-              </span>
+              <div className="flex flex-wrap items-center justify-center gap-1.5 md:hidden">
+                <DeveloperAvatar className="h-6 w-6 rounded-md" showLogoBadge={false} />
+                <span className="font-medium text-slate-600 text-[11px]">{developerBrand}</span>
+                <a
+                  href={APP_CONTACT_FACEBOOK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md bg-[#1877F2] hover:bg-[#1465d2] text-white text-[10px] font-bold"
+                >
+                  <FacebookIcon className="w-2.5 h-2.5" />
+                  <span>FB</span>
+                </a>
+                <a
+                  href={APP_CONTACT_FACEBOOK_GROUP}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md bg-[#0c56c2] hover:bg-[#09439a] text-white text-[10px] font-bold"
+                >
+                  <Users className="w-2.5 h-2.5" />
+                  <span>{isBn ? 'গ্রুপ' : 'Grp'}</span>
+                </a>
+                <a
+                  href={APP_CONTACT_WHATSAPP_GROUP}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md bg-[#16a34a] hover:bg-[#15803d] text-white text-[10px] font-bold"
+                >
+                  <WhatsAppIcon className="w-2.5 h-2.5" />
+                  <span>WA</span>
+                </a>
+              </div>
             )}
           </div>
         </div>

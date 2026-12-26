@@ -22,6 +22,7 @@ import { useSystemFontSync } from './hooks/useSystemFontSync';
 import { useUiPreferencesSync } from './hooks/useUiPreferencesSync';
 import { VersionUpgradeWelcomeModal } from './components/ui/VersionUpgradeWelcomeModal';
 import { MotionConfig } from 'motion/react';
+import { APP_LOGO_URL } from './version';
 
 // Route-Level Lazy Loading for Secondary Pages (F-27)
 const Institution = lazyWithRetry(() => import('./pages/Institution'));
@@ -170,7 +171,7 @@ export default function App() {
 
   React.useEffect(() => {
     const appName = whiteLabel?.enabled && whiteLabel.appName ? whiteLabel.appName : (institution?.name || 'BiddaCloud');
-    const appIcon = whiteLabel?.enabled && whiteLabel.appIcon ? whiteLabel.appIcon : (institution?.logoUrl || './icon.svg');
+    const appIcon = whiteLabel?.enabled && whiteLabel.appIcon ? whiteLabel.appIcon : (institution?.logoUrl || APP_LOGO_URL);
     
     document.title = appName;
     

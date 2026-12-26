@@ -18,6 +18,7 @@ import { EstablishmentDatePicker } from '../components/common/EstablishmentDateP
 import { SearchableSelect } from '../components/common/SearchableSelect';
 import { toEnglishNumber, toBengaliNumber } from '../utils/bengaliUtils';
 import { APP_VERSION } from '../constants/version';
+import { APP_LOGO_URL } from '../version';
 import { BiddalokOnboardingShell } from '../components/ui/biddalok-onboarding-shell';
 import { Button, Input, cn } from '../components/ui/biddalok-signin-card';
 import { OnboardingBackupRestoreModal } from '../components/system/OnboardingBackupRestoreModal';
@@ -738,7 +739,7 @@ export default function OnboardingWizard() {
   const previewLogo =
     whiteLabel?.enabled && whiteLabel.appIcon
       ? whiteLabel.appIcon
-      : instLogo || null;
+      : instLogo || APP_LOGO_URL;
 
   const stepsMeta = [
     {

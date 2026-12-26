@@ -8,9 +8,22 @@ import {
   Building2,
   MapPin,
   KeyRound,
+  Users,
 } from 'lucide-react';
 import { EducationNetworkDotMap, cn } from './biddalok-signin-card';
 import { toBengaliNumber } from '../../utils/bengaliUtils';
+import {
+  APP_LOGO_URL,
+  APP_CONTACT_FACEBOOK,
+  APP_CONTACT_FACEBOOK_GROUP,
+  APP_CONTACT_WHATSAPP_GROUP,
+} from '../../version';
+import {
+  FacebookIcon,
+  WhatsAppIcon,
+  DeveloperAvatar,
+  DeveloperSocialButtons,
+} from '../common/FacebookIcon';
 
 export interface OnboardingStepMeta {
   step: number;
@@ -127,7 +140,7 @@ export const BiddalokOnboardingShell: React.FC<BiddalokOnboardingShellProps> = (
               <div className="flex flex-col items-center text-center my-6">
                 <div className="mb-4">
                   {previewLogo ? (
-                    <div className="h-16 w-16 rounded-2xl bg-white p-1.5 border border-indigo-100 shadow-md shadow-indigo-900/10 flex items-center justify-center">
+                    <div className="h-22 w-22 rounded-2xl bg-white p-2 border border-sky-200/80 shadow-md shadow-sky-950/10 flex items-center justify-center">
                       <img
                         src={previewLogo}
                         alt={previewName}
@@ -230,16 +243,27 @@ export const BiddalokOnboardingShell: React.FC<BiddalokOnboardingShellProps> = (
               </nav>
 
               {/* Bottom Version Footer */}
-              <div className="pt-6 mt-4 border-t border-slate-200/70 flex items-center justify-between text-[11px] text-slate-500">
+              <div className="pt-4 mt-4 border-t border-slate-200/70 text-[11px] text-slate-600">
                 {!isWhiteLabel ? (
-                  <>
-                    <span className="font-medium">
-                      {isBn
-                        ? `বিদ্যা ক্লাউড সংস্করণ ${formattedVersion}`
-                        : `BiddaCloud v${formattedVersion}`}
-                    </span>
-                    <span className="text-slate-400">{developerBrand}</span>
-                  </>
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <DeveloperAvatar className="h-9 w-9 rounded-xl" />
+                        <div className="min-w-0 leading-tight">
+                          <span className="font-semibold text-slate-800 block truncate">
+                            {isBn ? `বিদ্যা ক্লাউড v${formattedVersion}` : `BiddaCloud v${formattedVersion}`}
+                          </span>
+                          <span className="text-[10px] text-slate-500 block truncate">{developerBrand}</span>
+                        </div>
+                      </div>
+                      <img
+                        src={APP_LOGO_URL}
+                        alt="BiddaCloud"
+                        className="h-7 w-7 rounded-md bg-white p-0.5 object-contain border border-slate-200 shrink-0"
+                      />
+                    </div>
+                    <DeveloperSocialButtons isBn={isBn} compact />
+                  </div>
                 ) : (
                   <span className="font-medium">{previewName}</span>
                 )}
@@ -401,7 +425,7 @@ export const BiddalokOnboardingShell: React.FC<BiddalokOnboardingShellProps> = (
             </div>
 
             {/* Bottom Security Footer (matching Sign-In) */}
-            <div className="mt-7 pt-4 border-t border-slate-100 flex items-center justify-between gap-2 text-[11px] text-slate-400">
+            <div className="mt-7 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
               <span className="inline-flex items-center gap-1.5 text-slate-500">
                 <ShieldCheck className="h-3.5 w-3.5 text-teal-600 shrink-0" />
                 <span>
@@ -411,9 +435,37 @@ export const BiddalokOnboardingShell: React.FC<BiddalokOnboardingShellProps> = (
                 </span>
               </span>
               {!isWhiteLabel && (
-                <span className="lg:hidden font-medium text-slate-400 shrink-0">
-                  v{formattedVersion}
-                </span>
+                <div className="flex flex-wrap items-center justify-center gap-1.5 lg:hidden">
+                  <DeveloperAvatar className="h-6 w-6 rounded-md" showLogoBadge={false} />
+                  <span className="font-medium text-slate-600 text-[11px]">{developerBrand}</span>
+                  <a
+                    href={APP_CONTACT_FACEBOOK}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md bg-[#1877F2] hover:bg-[#1465d2] text-white text-[10px] font-bold"
+                  >
+                    <FacebookIcon className="w-2.5 h-2.5" />
+                    <span>FB</span>
+                  </a>
+                  <a
+                    href={APP_CONTACT_FACEBOOK_GROUP}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md bg-[#0c56c2] hover:bg-[#09439a] text-white text-[10px] font-bold"
+                  >
+                    <Users className="w-2.5 h-2.5" />
+                    <span>{isBn ? 'গ্রুপ' : 'Grp'}</span>
+                  </a>
+                  <a
+                    href={APP_CONTACT_WHATSAPP_GROUP}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md bg-[#16a34a] hover:bg-[#15803d] text-white text-[10px] font-bold"
+                  >
+                    <WhatsAppIcon className="w-2.5 h-2.5" />
+                    <span>WA</span>
+                  </a>
+                </div>
               )}
             </div>
           </div>

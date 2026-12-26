@@ -47,6 +47,13 @@ import { InstitutionProfileConfirmBanner } from './system/InstitutionProfileConf
 import { LegacyLayoutMergeBanner } from './system/LegacyLayoutMergeBanner';
 import { UiThemeMode } from '../types';
 import { toast } from '../utils/toast';
+import {
+  APP_LOGO_URL,
+  APP_CONTACT_FACEBOOK,
+  APP_CONTACT_FACEBOOK_GROUP,
+  APP_CONTACT_WHATSAPP_GROUP,
+} from '../version';
+import { FacebookIcon, WhatsAppIcon, DeveloperAvatar } from './common/FacebookIcon';
 
 interface NavMenuItem extends CommandNavItem {
   label: string;
@@ -120,7 +127,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const appIcon =
     whiteLabel?.enabled && whiteLabel.appIcon
       ? whiteLabel.appIcon
-      : institution?.logoUrl || './icon.svg';
+      : institution?.logoUrl || APP_LOGO_URL;
   const appVersion = packageJson.version;
   const isBn = language === 'bn';
 
@@ -503,7 +510,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
         aria-label={isBn ? 'নেভিগেশন সাইডবার' : 'Navigation Sidebar'}
         className={`
           fixed lg:static inset-y-0 left-0 z-50
-          bg-[#0c1220] text-slate-100 flex flex-col border-r border-slate-800/90
+          bg-gradient-to-b from-[#081f3a] via-[#0b2a4d] to-[#081a30] text-slate-100 flex flex-col border-r border-sky-900/50
           transition-[width,transform] duration-200 ease-out print:hidden select-none pt-safe pb-safe
           ${
             isMobile
@@ -517,12 +524,12 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
         `}
       >
         {/* Brand Header */}
-        <div className="h-14 flex items-center justify-between border-b border-slate-800/80 px-3.5 shrink-0">
+        <div className="h-14 flex items-center justify-between border-b border-sky-800/40 px-3.5 shrink-0">
           <Link to="/" className="flex items-center gap-2.5 overflow-hidden min-w-0">
             <img
               src={appIcon}
-              alt="Logo"
-              className="w-8 h-8 rounded-lg shrink-0 object-cover bg-white/10 p-0.5 border border-white/10"
+              alt="BiddaCloud Logo"
+              className="w-8 h-8 rounded-lg shrink-0 object-contain bg-white p-0.5 shadow-sm border border-white/20"
             />
             {isSidebarExpanded && (
               <div className="flex flex-col min-w-0">
@@ -532,7 +539,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                 >
                   {appName}
                 </span>
-                <span className="text-[10px] text-slate-400 font-medium tracking-wide truncate">
+                <span className="text-[10px] text-sky-200/75 font-medium tracking-wide truncate">
                   {isBn ? BN_DICT['by_softdows'] : EN_DICT['by_softdows']}
                 </span>
               </div>
@@ -593,12 +600,12 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                         {isActive && (
                           <AnimatedActiveIndicator
                             layoutId="biddalok-sidebar-active"
-                            className="absolute inset-0 rounded-lg bg-slate-800/95 border border-slate-700/80"
+                            className="absolute inset-0 rounded-lg bg-sky-500/20 border border-sky-400/35"
                           />
                         )}
                         {isActive && (
                           <span
-                            className="absolute left-0 top-1.5 bottom-1.5 w-[3px] rounded-r-full bg-teal-400 z-10"
+                            className="absolute left-0 top-1.5 bottom-1.5 w-[3px] rounded-r-full bg-amber-400 z-10"
                             aria-hidden="true"
                           />
                         )}
@@ -656,18 +663,53 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 
           {isSidebarExpanded ? (
             <div className="flex items-center justify-between gap-2 px-1">
-              <div className="min-w-0">
-                <p className="font-semibold text-slate-300 text-[11px] truncate">
-                  {isBn ? 'বিদ্যা ক্লাউড' : 'BiddaCloud'}
-                </p>
-                <p className="text-slate-500 text-[10px] font-mono">v{appVersion}</p>
+              <div className="flex items-center gap-2 min-w-0">
+                <DeveloperAvatar className="w-8 h-8 rounded-lg" showLogoBadge={false} />
+                <div className="min-w-0">
+                  <p className="font-semibold text-slate-100 text-[11px] truncate">
+                    {isBn ? 'বিদ্যা ক্লাউড' : 'BiddaCloud'} <span className="text-sky-300/80 font-mono text-[10px]">v{appVersion}</span>
+                  </p>
+                  <p className="text-sky-200/75 text-[10px] truncate leading-tight">S.M. ATIQUR RAHMAN</p>
+                  <div className="flex items-center gap-1 mt-1">
+                    <a
+                      href={APP_CONTACT_FACEBOOK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={isBn ? 'ফেসবুক প্রোফাইল' : 'Facebook Profile'}
+                      className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-[#1877F2] hover:bg-[#1465d2] text-white text-[9px] font-bold shrink-0 transition-colors"
+                    >
+                      <FacebookIcon className="w-2.5 h-2.5" />
+                      <span>FB</span>
+                    </a>
+                    <a
+                      href={APP_CONTACT_FACEBOOK_GROUP}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={isBn ? 'ফেসবুক গ্রুপ' : 'Facebook Group'}
+                      className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-[#0c56c2] hover:bg-[#09439a] text-white text-[9px] font-bold shrink-0 transition-colors"
+                    >
+                      <Users className="w-2.5 h-2.5" />
+                      <span>{isBn ? 'গ্রুপ' : 'Grp'}</span>
+                    </a>
+                    <a
+                      href={APP_CONTACT_WHATSAPP_GROUP}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={isBn ? 'হোয়াটসঅ্যাপ গ্রুপ' : 'WhatsApp Group'}
+                      className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-[#16a34a] hover:bg-[#15803d] text-white text-[9px] font-bold shrink-0 transition-colors"
+                    >
+                      <WhatsAppIcon className="w-2.5 h-2.5" />
+                      <span>WA</span>
+                    </a>
+                  </div>
+                </div>
               </div>
               {!isMobile && (
                 <button
                   type="button"
                   onClick={() => updateUiPreferences({ sidebarCollapsed: true })}
                   title={isBn ? 'সাইডবার সংকুচিত করুন' : 'Collapse sidebar'}
-                  className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
+                  className="p-1.5 rounded-lg text-sky-200/70 hover:text-white hover:bg-sky-900/50 transition-colors cursor-pointer shrink-0"
                 >
                   <PanelLeftClose className="w-4 h-4" />
                 </button>

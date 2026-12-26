@@ -29,6 +29,18 @@ import { AccessControlManager } from '../components/AccessControlManager';
 import { SystemFontSettingsPanel } from '../components/common/SystemFontSettingsPanel';
 import { AuthorityLogoManager } from '../components/common/AuthorityLogoManager';
 import { BackupRestoreWorkspace } from '../components/system/BackupRestoreWorkspace';
+import {
+  APP_LOGO_URL,
+  APP_CONTACT_FACEBOOK,
+  APP_CONTACT_FACEBOOK_GROUP,
+  APP_CONTACT_WHATSAPP_GROUP,
+} from '../version';
+import {
+  FacebookIcon,
+  WhatsAppIcon,
+  DeveloperAvatar,
+  DeveloperSocialButtons,
+} from '../components/common/FacebookIcon';
 
 type AdminTab = 'database' | 'authority_logos' | 'fonts' | 'security' | 'users' | 'cleanup' | 'about';
 
@@ -547,26 +559,29 @@ export const SystemAdmin: React.FC = () => {
           <div className="max-w-xl">
             {/* Developer & Designer Card: S.M. ATIQUR RAHMAN */}
             <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm space-y-4">
-              <div className="flex items-start justify-between border-b border-slate-100 dark:border-slate-800 pb-4">
-                <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-600 to-indigo-700 text-white flex items-center justify-center font-black text-xl shadow-md shrink-0">
-                    A
-                  </div>
-                  <div>
+              <div className="flex items-start justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-4">
+                <div className="flex items-center gap-4 min-w-0">
+                  <DeveloperAvatar className="w-16 h-16 rounded-2xl" />
+                  <div className="min-w-0">
                     <span className="text-[10px] font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider block">
                       {isBn ? BN_DICT['lead_developer_founder'] : EN_DICT['lead_developer_founder']}
                     </span>
-                    <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
+                    <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100 mt-0.5 truncate">
                       S.M. ATIQUR RAHMAN
                     </h3>
-                    <p className="text-xs font-medium text-slate-500">BiddaCloud (বিদ্যা ক্লাউড)</p>
+                    <p className="text-xs font-medium text-slate-500 mt-0.5">BiddaCloud (বিদ্যা ক্লাউড)</p>
                   </div>
                 </div>
 
-                <span className="bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 text-[10px] px-2.5 py-1 rounded-full font-bold border border-indigo-200 dark:border-indigo-800">
-                  BiddaCloud
-                </span>
+                <img
+                  src={APP_LOGO_URL}
+                  alt="BiddaCloud Logo"
+                  className="w-11 h-11 rounded-xl bg-white p-1 object-contain border border-sky-200 dark:border-sky-800 shadow-xs shrink-0"
+                />
               </div>
+
+              {/* Action Buttons: FB Profile, FB Group, WhatsApp Group */}
+              <DeveloperSocialButtons isBn={isBn} />
 
               <div className="space-y-2.5 text-xs">
                 {/* Email */}
@@ -580,6 +595,7 @@ export const SystemAdmin: React.FC = () => {
                   </div>
                   <div className="flex items-center gap-1.5 shrink-0">
                     <button
+                      type="button"
                       onClick={() => handleCopy('atiqurbd123@gmail.com', 'dev_email')}
                       className="p-1.5 rounded-lg bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:text-indigo-600 border border-slate-200 dark:border-slate-600"
                       title="Copy"
@@ -593,6 +609,84 @@ export const SystemAdmin: React.FC = () => {
                       {isBn ? BN_DICT['mail'] : EN_DICT['mail']}
                     </a>
                   </div>
+                </div>
+
+                {/* Facebook Profile */}
+                <div className="flex items-center justify-between p-3 bg-sky-50/70 dark:bg-sky-950/30 rounded-xl border border-sky-200/70 dark:border-sky-800/50">
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <div className="w-7 h-7 rounded-lg bg-[#1877F2] text-white flex items-center justify-center shrink-0">
+                      <FacebookIcon className="w-4 h-4" />
+                    </div>
+                    <div className="min-w-0">
+                      <span className="text-[10px] text-slate-400 uppercase font-semibold block">
+                        {isBn ? 'ফেসবুক প্রোফাইল' : 'Facebook Profile'}
+                      </span>
+                      <span className="font-medium text-slate-800 dark:text-slate-200 truncate block text-xs">
+                        facebook.com/syberrebel
+                      </span>
+                    </div>
+                  </div>
+                  <a
+                    href={APP_CONTACT_FACEBOOK}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#1877F2] hover:bg-[#1465d2] text-white font-bold text-xs px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 shrink-0 transition-colors"
+                  >
+                    <FacebookIcon className="w-3.5 h-3.5" />
+                    <span>{isBn ? 'যোগাযোগ' : 'Visit'}</span>
+                  </a>
+                </div>
+
+                {/* Facebook Group */}
+                <div className="flex items-center justify-between p-3 bg-blue-50/70 dark:bg-blue-950/30 rounded-xl border border-blue-200/70 dark:border-blue-800/50">
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <div className="w-7 h-7 rounded-lg bg-[#0c56c2] text-white flex items-center justify-center shrink-0">
+                      <Users className="w-4 h-4" />
+                    </div>
+                    <div className="min-w-0">
+                      <span className="text-[10px] text-slate-400 uppercase font-semibold block">
+                        {isBn ? 'ফেসবুক গ্রুপ' : 'Facebook Group'}
+                      </span>
+                      <span className="font-medium text-slate-800 dark:text-slate-200 truncate block text-xs">
+                        {isBn ? 'অফিশিয়াল কমিউনিটি গ্রুপ' : 'Official Community Group'}
+                      </span>
+                    </div>
+                  </div>
+                  <a
+                    href={APP_CONTACT_FACEBOOK_GROUP}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#0c56c2] hover:bg-[#09439a] text-white font-bold text-xs px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 shrink-0 transition-colors"
+                  >
+                    <Users className="w-3.5 h-3.5" />
+                    <span>{isBn ? 'যুক্ত হোন' : 'Join'}</span>
+                  </a>
+                </div>
+
+                {/* WhatsApp Group */}
+                <div className="flex items-center justify-between p-3 bg-emerald-50/70 dark:bg-emerald-950/30 rounded-xl border border-emerald-200/70 dark:border-emerald-800/50">
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <div className="w-7 h-7 rounded-lg bg-[#16a34a] text-white flex items-center justify-center shrink-0">
+                      <WhatsAppIcon className="w-4 h-4" />
+                    </div>
+                    <div className="min-w-0">
+                      <span className="text-[10px] text-slate-400 uppercase font-semibold block">
+                        {isBn ? 'হোয়াটসঅ্যাপ গ্রুপ' : 'WhatsApp Group'}
+                      </span>
+                      <span className="font-medium text-slate-800 dark:text-slate-200 truncate block text-xs">
+                        {isBn ? 'তাৎক্ষণিক সহায়তা ও আপডেট' : 'Quick Support & Updates'}
+                      </span>
+                    </div>
+                  </div>
+                  <a
+                    href={APP_CONTACT_WHATSAPP_GROUP}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#16a34a] hover:bg-[#15803d] text-white font-bold text-xs px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 shrink-0 transition-colors"
+                  >
+                    <WhatsAppIcon className="w-3.5 h-3.5" />
+                    <span>{isBn ? 'যুক্ত হোন' : 'Join'}</span>
+                  </a>
                 </div>
               </div>
             </div>

@@ -13,21 +13,22 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['icon.svg', 'icon.png', 'icon.ico', 'fonts/**/*.woff2', 'fonts/**/*.ttf'],
+        includeAssets: ['biddacloud-logo.png', 'icon.png', 'icon.ico', 'fonts/**/*.woff2', 'fonts/**/*.ttf'],
         manifest: {
           id: `com.softdows.biddalok`,
           name: 'BiddaCloud',
           short_name: 'BiddaCloud',
           description: `BiddaCloud by S.M. ATIQUR RAHMAN v${pkg.version} - School & Institution Management`,
-          theme_color: '#ffffff',
+          theme_color: '#0e335c',
+          background_color: '#0e335c',
           icons: [
             {
-              src: 'icon.png',
+              src: 'biddacloud-logo.png',
               sizes: '192x192',
               type: 'image/png'
             },
             {
-              src: 'icon.png',
+              src: 'biddacloud-logo.png',
               sizes: '512x512',
               type: 'image/png'
             }
